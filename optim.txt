@@ -1,3 +1,3 @@
-version=1.2.7
+version=1.2.24
 url=optim.exe
-sha256=23a11a33d8fbb36f1912ec503abe9889b244d2f7ee82747616f31cccd1bd8fe6
+sha256=9639ec141f41ac7ed6ea1a773b0121162c0f848a81ca2bbb3929eb671d31fe2a
