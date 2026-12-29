@@ -1,3 +1,3 @@
-version=1.2.27
+version=1.2.31
 url=reshade.exe
-sha256=677d0edb22537fc9a37fa270f831541b043bfe94c51b8f7abbe78ccbf4bfc66c
+sha256=0108ee8b88208b5712fb0a53e5c9c03785fceb5289d29fd8d440ab7ce9812c85

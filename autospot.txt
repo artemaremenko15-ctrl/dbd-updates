@@ -1,3 +1,3 @@
-version=1.2.27
+version=1.2.31
 url=autospot.exe
-sha256=0b9babc0ed2aabcf042a0790ccc4fa354d028e71c06095475703ba377dfc9b6a
+sha256=3187398d6ab665a976dc6de6bdb8cd29023d4892ab40610bb12b4d995a5dde7e
