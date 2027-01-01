@@ -1,3 +1,3 @@
-version=1.2.41
+version=1.2.43
 url=scan.exe
-sha256=eb9a930726e145ee6a4fe3a68f4f7c23fae8b5725c705f2206fe964c0bedbce0
+sha256=7a0c8bbda701106aab05c8ac6a47a8bd5b5c1e4931e43da9e094d52f53648d90
